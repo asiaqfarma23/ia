@@ -1,0 +1,11 @@
+```bash
+git clone https://example.com/ia-invest-dashboard.git
+cd ia-invest-dashboard
+```
+
+Se você baixou o ZIP, apenas extraia e entre na pasta:
+
+```bash
+unzip ia-invest-dashboard.zip -d ia-invest-dashboard
+cd ia-invest-dashboard
+```
